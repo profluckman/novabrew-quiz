@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NovaBrew Coffee Taste Profile Quiz
 
-## Getting Started
+A personality-based coffee matching quiz built for NovaBrew Coffee Co. The quiz helps subscribers discover their coffee personality and see coffee options that fit their taste profile.
 
-First, run the development server:
+## Why This Exists
+
+NovaBrew's core business challenge is retention. Customers want to feel like their subscription understands their preferences instead of sending generic recommendations. This prototype turns that insight into a simple customer-facing experience: ask the right questions, classify the customer into a useful taste profile, and recommend coffees that feel personally relevant.
+
+## Coffee Personalities
+
+- **Bold Explorer**: Intense, dark, adventurous, and espresso-forward.
+- **Smooth Operator**: Balanced, reliable, medium-roast, and crowd-pleasing.
+- **Cozy Classic**: Comforting, warm, familiar, and built around easy morning rituals.
+- **Wild Card**: Experimental, funky, surprising, and discovery-driven.
+
+## What The Quiz Does
+
+- Asks a mix of lifestyle and direct preference questions.
+- Calculates a primary and secondary coffee personality.
+- Shows coffee options that fit the customer's profile.
+- Uses a premium dark visual style with friendly, colorful answer buttons.
+- Adds a celebratory confetti moment when results are revealed.
+
+## Built With
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+## Business Use Case
+
+This is a customer personalization prototype designed to help NovaBrew test whether preference-aware onboarding can improve trust, engagement, and subscription retention. It gives the company a practical starting point for learning what customers want before investing in a larger recommendation-system overhaul.
+
+## Local Preview
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then open `http://localhost:3000`.
