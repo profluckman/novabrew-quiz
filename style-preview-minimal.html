@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NovaBrew Style Preview - Minimal</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f7f4ee; color: #1f2520; min-height: 100vh; display: grid; place-items: center; padding: 32px; }
+  main { width: min(760px, 100%); background: #fffdf8; border: 1px solid #ded8ca; border-radius: 8px; padding: 42px; box-shadow: 0 18px 45px rgba(44, 38, 28, .08); }
+  .eyebrow { color: #7a6f5d; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+  h1 { font-family: Georgia, serif; font-size: clamp(34px, 5vw, 56px); line-height: 1.02; margin: 14px 0 16px; letter-spacing: 0; }
+  p { color: #5d625b; font-size: 17px; line-height: 1.6; margin: 0 0 30px; }
+  .options { display: grid; gap: 12px; }
+  button { width: 100%; border: 1px solid #d7cfbf; background: #ffffff; color: #262b27; border-radius: 8px; padding: 18px 20px; text-align: left; font-size: 16px; line-height: 1.35; cursor: pointer; transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+  button:hover { transform: translateY(-2px); border-color: #8a6f45; box-shadow: 0 10px 24px rgba(74, 58, 37, .10); }
+  .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 26px; color: #8a857b; font-size: 14px; }
+  .bar { width: 160px; height: 6px; background: #e7e0d2; border-radius: 999px; overflow: hidden; }
+  .bar span { display: block; width: 38%; height: 100%; background: #6f8a67; }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">NovaBrew Taste Profile</div>
+  <h1>Your ideal Saturday coffee moment?</h1>
+  <p>Choose the answer that feels most like you. We will use your responses to shape a coffee profile that feels personal, not random.</p>
+  <section class="options" aria-label="Answer options">
+    <button>A quiet pour-over ritual before the rest of the world wakes up.</button>
+    <button>A smooth cup that works for breakfast, emails, and everything after.</button>
+    <button>A warm mug, a soft chair, and nowhere urgent to be.</button>
+    <button>A surprise single-origin that tastes unlike anything you have tried.</button>
+  </section>
+  <div class="footer"><span>Question 2 of 6</span><div class="bar"><span></span></div></div>
+</main>
+</body>
+</html>
