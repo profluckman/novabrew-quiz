@@ -231,7 +231,7 @@ export default function Home() {
                 Find the coffee that feels picked for you
               </p>
               <h1 className="max-w-3xl text-5xl font-black leading-[0.96] tracking-normal text-[#fffaf0] sm:text-6xl lg:text-7xl">
-                Meet your coffee personality.
+                Meet your coffee personality, then taste the match.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-[#d8c8ad] sm:text-xl">
                 Answer six quick questions and NovaBrew will match you to a primary profile, a secondary tendency, and the coffees most likely to earn a permanent spot in your morning.
